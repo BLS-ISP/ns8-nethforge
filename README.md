@@ -13,6 +13,8 @@ This repository provides the NethServer 8 (NS8) Software Center index for module
 - **[Central Monitoring Hub](https://github.com/BLS-ISP/ns8-centralmonitoringservice)** (`ghcr.io/bls-isp/central-monitoring-hub`) — Multi-tenant MSP monitoring, logging, alerting, and Grafana portal hub with Snappy/Protobuf server-side tenant stamping, PromQL AST isolation, optional S3/MinIO + Thanos long-term retention, NS8 LDAP/AD SSO, 78 standard alert rules, and 1-click Windows/Linux/Docker agent bundles.
 - **[Central Monitoring Collector](https://github.com/BLS-ISP/ns8-centralmonitoringservice)** (`ghcr.io/bls-isp/central-monitoring-collector`) — Lightweight rootless Grafana Alloy site collector for customer NethServer 8 clusters and LAN infrastructure (Proxmox VE, Windows, Linux, SNMP v2c/v3, RFC5424 Syslog) with outbound HTTPS push and local disk WAL buffering.
 
+- **[GitLab Runner](https://github.com/BLS-ISP/NS8-GitLab-Runner)** (ghcr.io/bls-isp/gitlab-runner) — Isolated rootless GitLab CI/CD Runner with Podman executor for multi-instance and multi-node horizontal scaling.
+
 ## How to add this repository in NethServer 8
 
 In the NethServer 8 Cluster Admin UI, navigate to **Settings → Software repositories → Add repository**:
