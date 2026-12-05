@@ -14,7 +14,7 @@ This repository provides the NethServer 8 (NS8) Software Center index for module
 - **[Central Monitoring Collector](https://github.com/BLS-ISP/ns8-centralmonitoringservice)** (`ghcr.io/bls-isp/central-monitoring-collector`) — Lightweight rootless Grafana Alloy site collector for customer NethServer 8 clusters and LAN infrastructure (Proxmox VE, Windows, Linux, SNMP v2c/v3, RFC5424 Syslog) with outbound HTTPS push and local disk WAL buffering.
 
 - **[GitLab Runner](https://github.com/BLS-ISP/NS8-GitLab-Runner)** (ghcr.io/bls-isp/gitlab-runner) — Isolated rootless GitLab CI/CD Runner with Podman executor for multi-instance and multi-node horizontal scaling.
-- **[Proxmox VE](https://github.com/BLS-ISP/ns8-proxmox)** (`ghcr.io/bls-isp/proxmox`) — 1-click privileged Proxmox VE 8 KVM/LXC hypervisor running directly on the NS8 host kernel (`/dev/kvm`) with NS8 Cockpit infrastructure control center (Host-LAN-Bridge with 60s auto-rollback, optional Host-ZFS with Secure Boot guard, WireGuard Multi-Node mesh, NS8 AD/LDAP realm sync, and Restic config-only Backup Guard).
+- **[Proxmox VE](https://github.com/BLS-ISP/ns8-proxmox)** (`ghcr.io/bls-isp/proxmox`) — 1-click privileged Proxmox VE 9 (Debian 13 Trixie) KVM/LXC hypervisor running directly on the NS8 host kernel (`/dev/kvm`) with NS8 Cockpit infrastructure control center (Host-LAN-Bridge with 60s auto-rollback, optional Host-ZFS with Secure Boot guard, WireGuard Multi-Node mesh, NS8 AD/LDAP realm & ACL sync, and Restic config-only Backup Guard).
 
 ## How to add this repository in NethServer 8
 
