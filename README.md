@@ -15,6 +15,7 @@ This repository provides the NethServer 8 (NS8) Software Center index for module
 
 - **[GitLab Runner](https://github.com/BLS-ISP/NS8-GitLab-Runner)** (ghcr.io/bls-isp/gitlab-runner) — Isolated rootless GitLab CI/CD Runner with Podman executor for multi-instance and multi-node horizontal scaling.
 - **[Proxmox VE](https://github.com/BLS-ISP/ns8-proxmox)** (`ghcr.io/bls-isp/proxmox`) — 1-click privileged Proxmox VE 9 (Debian 13 Trixie) KVM/LXC hypervisor running directly on the NS8 host kernel (`/dev/kvm`) with NS8 Cockpit infrastructure control center (Host-LAN-Bridge with 60s auto-rollback, optional Host-ZFS with Secure Boot guard, WireGuard Multi-Node mesh, NS8 AD/LDAP realm & ACL sync, and Restic config-only Backup Guard).
+- **[OKD](https://github.com/BLS-ISP/ns8-okd)** (`ghcr.io/bls-isp/okd`) — Lightweight containerized Kubernetes (`k3s`) with the official OKD Web Console (`origin-console`), OLM OperatorHub, Helm, Dex OIDC SSO (local admin + NS8 Samba AD / OpenLDAP), optional userspace NFS `ReadWriteMany` storage, and 1-click multi-node worker scaling over NethServer 8 WireGuard.
 
 ## How to add this repository in NethServer 8
 
