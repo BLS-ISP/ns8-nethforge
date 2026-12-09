@@ -6,8 +6,7 @@
     "de": "1-Klick Proxmox-VE-9-KVM/LXC-Hypervisor mit NS8-Infrastruktur-Schaltzentrale (Host-LAN-Bridge, ZFS, WireGuard-Multi-Node, AD/LDAP-Sync und Backup-Warnampel)"
   },
   "categories": [
-    "administration",
-    "network"
+    "system_administration"
   ],
   "authors": [
     {
